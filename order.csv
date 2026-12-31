@@ -1,0 +1,9 @@
+order_id,customer,city,amount
+1,Ahmad,Amman,120.50
+2,Sara,Irbid,80.00
+3,Laith,Amman,
+4,Mona,Zarqa,45.25
+5,Khaled,Irbid,abc
+6,Huda,Amman,200.00
+7,Yazan,Zarqa,60.75
+8,Rana,Irbid,150.00
